@@ -5,7 +5,6 @@ The versions of this package have three parts, `design.breaking.compatible`: the
 ## 1.2.0 (2026-12-05)
 
 * Breaking change: Requires Messages 1.1.0, Factory 1.1.0 and Primitives 1.2.0, where the numeric values of codes changed. Rebuild anything compiled against an earlier version (#20).
-* Added: First stable release: the samples of 1.1.0-alpha, which build identifiers with valid check digits, depending on the stable Primitives 1.1.1, Messages 1.0.1 and Factory 1.0.0 (#17).
 
 ## 1.1.0 (2026-10-25)
 
